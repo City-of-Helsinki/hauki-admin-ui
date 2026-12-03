@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.17.3](https://github.com/City-of-Helsinki/hauki-admin-ui/compare/hauki-admin-ui-v1.17.2...hauki-admin-ui-v1.17.3) (2026-12-03)
+
+
+### Dependencies
+
+* Bump react-router from 7.18.3 to 7.18.5 ([5e719c5](https://github.com/City-of-Helsinki/hauki-admin-ui/commit/5e719c5a3e6a7eb5b90449aa61ec06adc29f656d))
+
 ## [1.17.2](https://github.com/City-of-Helsinki/hauki-admin-ui/compare/hauki-admin-ui-v1.17.1...hauki-admin-ui-v1.17.2) (2026-11-26)
 
 
