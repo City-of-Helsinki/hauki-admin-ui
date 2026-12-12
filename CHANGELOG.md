@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.17.4](https://github.com/City-of-Helsinki/hauki-admin-ui/compare/hauki-admin-ui-v1.17.3...hauki-admin-ui-v1.17.4) (2026-12-12)
+
+
+### Bug Fixes
+
+* Rename SENTRY_RELEASE to APP_RELEASE in Dockerfile ([3a839da](https://github.com/City-of-Helsinki/hauki-admin-ui/commit/3a839da5af7c077dcd78c1efd90bb4800e52f08f))
+
 ## [1.17.3](https://github.com/City-of-Helsinki/hauki-admin-ui/compare/hauki-admin-ui-v1.17.2...hauki-admin-ui-v1.17.3) (2026-12-03)
 
 
