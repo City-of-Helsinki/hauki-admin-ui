@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.17.4](https://github.com/City-of-Helsinki/hauki-admin-ui/compare/hauki-admin-ui-v1.17.3...hauki-admin-ui-v1.17.4) (2027-01-02)
+
+
+### Bug Fixes
+
+* Rename SENTRY_RELEASE to APP_RELEASE in Dockerfile ([3a839da](https://github.com/City-of-Helsinki/hauki-admin-ui/commit/3a839da5af7c077dcd78c1efd90bb4800e52f08f))
+
+
+### Dependencies
+
+* Bump cross-spawn from 7.0.6 to 7.1.2 ([f843a31](https://github.com/City-of-Helsinki/hauki-admin-ui/commit/f843a310a1bde722c49b410d4afb2296ef29e06d))
+* Bump postcss-selector-parser from 7.1.7 to 7.2.1 ([0480e78](https://github.com/City-of-Helsinki/hauki-admin-ui/commit/0480e788fff2a6f13f3df3699fd4b0e1e5bce7c9))
+* Bump vite from 8.3.5 to 8.3.7 ([b85207b](https://github.com/City-of-Helsinki/hauki-admin-ui/commit/b85207b8544fcde0ace4407b0d6c32a3c2e23a23))
+
 ## [1.17.3](https://github.com/City-of-Helsinki/hauki-admin-ui/compare/hauki-admin-ui-v1.17.2...hauki-admin-ui-v1.17.3) (2026-12-03)
 
 
